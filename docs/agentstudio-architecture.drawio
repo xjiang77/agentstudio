@@ -1,0 +1,178 @@
+<mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    
+    <!-- ===== FRONTEND LAYER (Green) ===== -->
+    <mxCell id="frontend-layer" value="Frontend" style="rounded=1;fillColor=#CEEAD6;strokeColor=#188038;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
+      <mxGeometry x="30" y="30" width="740" height="175" as="geometry"/>
+    </mxCell>
+    
+    <!-- Tech Stack Row -->
+    <mxCell id="fe-react" value="React 19&#xa;TypeScript" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="50" y="65" width="110" height="45" as="geometry"/>
+    </mxCell>
+    <mxCell id="fe-vite" value="Vite 7&#xa;Hot Reload" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="170" y="65" width="110" height="45" as="geometry"/>
+    </mxCell>
+    <mxCell id="fe-tailwind" value="TailwindCSS&#xa;Responsive" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="290" y="65" width="110" height="45" as="geometry"/>
+    </mxCell>
+    <mxCell id="fe-router" value="React Router&#xa;DOM" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="410" y="65" width="110" height="45" as="geometry"/>
+    </mxCell>
+    <mxCell id="fe-i18n" value="react-i18next&#xa;EN/CN" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="530" y="65" width="110" height="45" as="geometry"/>
+    </mxCell>
+    <mxCell id="fe-testing" value="Vitest&#xa;Playwright" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
+      <mxGeometry x="650" y="65" width="100" height="45" as="geometry"/>
+    </mxCell>
+    
+    <!-- State Management Sub-layer -->
+    <mxCell id="fe-state-layer" value="State Management: Zustand (Client) + React Query (Server) + EventBus" style="rounded=1;fillColor=#E8F5E9;strokeColor=#188038;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="50" y="120" width="700" height="35" as="geometry"/>
+    </mxCell>
+    
+    <!-- Components Sub-layer -->
+    <mxCell id="fe-components" value="Components: Chat UI │ Tool Renderer (22+ Tools) │ File Explorer │ Agent Config │ Settings" style="rounded=1;fillColor=#E8F5E9;strokeColor=#188038;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="50" y="163" width="700" height="35" as="geometry"/>
+    </mxCell>
+    
+    <!-- ===== COMMUNICATION LAYER (Yellow) ===== -->
+    <mxCell id="comm-layer" value="Communication:  REST API  │  SSE Streaming (60fps RAF)  │  WebSocket" style="rounded=1;fillColor=#FEEFC3;strokeColor=#E37400;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="30" y="220" width="740" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- ===== BACKEND LAYER (Blue) ===== -->
+    <mxCell id="backend-layer" value="Backend (Express + TypeScript)" style="rounded=1;fillColor=#C6DAFC;strokeColor=#1A73E8;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
+      <mxGeometry x="30" y="275" width="740" height="200" as="geometry"/>
+    </mxCell>
+    
+    <!-- Routes Sub-layer -->
+    <mxCell id="be-routes" value="Routes: /agents │ /mcp │ /a2a │ /files │ /commands │ /projects │ /tasks │ /usage │ /plugins" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="50" y="310" width="700" height="30" as="geometry"/>
+    </mxCell>
+    
+    <!-- Services Sub-layer Container -->
+    <mxCell id="be-services-container" value="Services" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+      <mxGeometry x="50" y="350" width="700" height="115" as="geometry"/>
+    </mxCell>
+    
+    <!-- Services Grid - Row 1 -->
+    <mxCell id="svc-session" value="Session&#xa;Manager" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="65" y="375" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-agent" value="Agent&#xa;Storage" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="175" y="375" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-project" value="Project&#xa;Metadata" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="285" y="375" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-askuser" value="AskUser&#xa;Question" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="395" y="375" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-plugin" value="Plugin&#xa;System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="505" y="375" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-context" value="Context&#xa;Builder" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="615" y="375" width="120" height="38" as="geometry"/>
+    </mxCell>
+    
+    <!-- Services Grid - Row 2 -->
+    <mxCell id="svc-scheduler" value="Scheduler&#xa;Service" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="65" y="420" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-task" value="Task&#xa;Executor" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="175" y="420" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-a2a" value="A2A&#xa;Services" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="285" y="420" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-slack" value="Slack&#xa;Integration" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="395" y="420" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-tunnel" value="Tunnel&#xa;Service" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="505" y="420" width="100" height="38" as="geometry"/>
+    </mxCell>
+    <mxCell id="svc-metrics" value="Metrics &amp;&#xa;Usage" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="615" y="420" width="120" height="38" as="geometry"/>
+    </mxCell>
+    
+    <!-- ===== AI INTEGRATION LAYER (Blue) ===== -->
+    <mxCell id="ai-layer" value="AI Integration" style="rounded=1;fillColor=#C6DAFC;strokeColor=#1A73E8;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
+      <mxGeometry x="30" y="490" width="740" height="85" as="geometry"/>
+    </mxCell>
+    
+    <!-- CodeBuddy Agent SDK Container -->
+    <mxCell id="ai-sdk-container" value="CodeBuddy Agent SDK" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+      <mxGeometry x="50" y="520" width="700" height="48" as="geometry"/>
+    </mxCell>
+    
+    <!-- SDK Components -->
+    <mxCell id="sdk-session" value="Session API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="65" y="538" width="140" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="sdk-tool" value="Tool System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="215" y="538" width="140" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="sdk-mcp" value="MCP Protocol" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="365" y="538" width="140" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="sdk-streaming" value="Streaming Handler" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="515" y="538" width="140" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="sdk-subagent" value="Subagents" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="665" y="538" width="70" height="24" as="geometry"/>
+    </mxCell>
+    
+    <!-- ===== EXTERNAL SERVICES LAYER (Purple) ===== -->
+    <mxCell id="ext-layer" value="External Services" style="rounded=1;fillColor=#E8D5E8;strokeColor=#7B1FA2;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
+      <mxGeometry x="30" y="590" width="740" height="75" as="geometry"/>
+    </mxCell>
+    
+    <!-- External Service Boxes -->
+    <mxCell id="ext-anthropic" value="Anthropic&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="50" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-openai" value="OpenAI&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="160" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-a2a" value="A2A&#xa;Agents" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="270" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-slack" value="Slack&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="380" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-posthog" value="PostHog&#xa;Analytics" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="490" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-mcp" value="MCP&#xa;Servers" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="600" y="622" width="100" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ext-fs" value="File&#xa;System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
+      <mxGeometry x="710" y="622" width="50" height="36" as="geometry"/>
+    </mxCell>
+    
+    <!-- ===== CONNECTION ARROWS ===== -->
+    <!-- Frontend to Communication -->
+    <mxCell id="arrow-fe-comm" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="frontend-layer" target="comm-layer">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <!-- Communication to Backend -->
+    <mxCell id="arrow-comm-be" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="comm-layer" target="backend-layer">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <!-- Backend to AI Integration -->
+    <mxCell id="arrow-be-ai" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="backend-layer" target="ai-layer">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+    <!-- AI Integration to External Services -->
+    <mxCell id="arrow-ai-ext" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ai-layer" target="ext-layer">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    
+  </root>
+</mxGraphModel>
