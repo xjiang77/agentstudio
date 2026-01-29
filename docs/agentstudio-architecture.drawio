@@ -1,177 +1,320 @@
-<mxGraphModel>
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
   <root>
-    <mxCell id="0"/>
-    <mxCell id="1" parent="0"/>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
     
-    <!-- ===== FRONTEND LAYER (Green) ===== -->
-    <mxCell id="frontend-layer" value="Frontend" style="rounded=1;fillColor=#CEEAD6;strokeColor=#188038;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
-      <mxGeometry x="30" y="30" width="740" height="175" as="geometry"/>
+    <!-- ==================== 前端层 ==================== -->
+    <mxCell id="frontend-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=2;arcSize=4;" value="" vertex="1">
+      <mxGeometry x="40" y="30" width="920" height="70" as="geometry" />
     </mxCell>
-    
-    <!-- Tech Stack Row -->
-    <mxCell id="fe-react" value="React 19&#xa;TypeScript" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="50" y="65" width="110" height="45" as="geometry"/>
+    <mxCell id="frontend-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#1565C0;" value="前端层 (Frontend)" vertex="1">
+      <mxGeometry x="410" y="34" width="180" height="20" as="geometry" />
     </mxCell>
-    <mxCell id="fe-vite" value="Vite 7&#xa;Hot Reload" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="170" y="65" width="110" height="45" as="geometry"/>
+    <mxCell id="react-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;fontColor=#1565C0;" value="React + TypeScript + Vite" vertex="1">
+      <mxGeometry x="55" y="58" width="175" height="34" as="geometry" />
     </mxCell>
-    <mxCell id="fe-tailwind" value="TailwindCSS&#xa;Responsive" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="290" y="65" width="110" height="45" as="geometry"/>
+    <mxCell id="state-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;fontColor=#1565C0;" value="Zustand + React Query" vertex="1">
+      <mxGeometry x="240" y="58" width="170" height="34" as="geometry" />
     </mxCell>
-    <mxCell id="fe-router" value="React Router&#xa;DOM" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="410" y="65" width="110" height="45" as="geometry"/>
+    <mxCell id="ui-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;fontColor=#1565C0;" value="Chat UI + Tool Renderer" vertex="1">
+      <mxGeometry x="420" y="58" width="175" height="34" as="geometry" />
     </mxCell>
-    <mxCell id="fe-i18n" value="react-i18next&#xa;EN/CN" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="530" y="65" width="110" height="45" as="geometry"/>
+    <mxCell id="tools-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;fontColor=#1565C0;" value="22+ Tool Components" vertex="1">
+      <mxGeometry x="605" y="58" width="165" height="34" as="geometry" />
     </mxCell>
-    <mxCell id="fe-testing" value="Vitest&#xa;Playwright" style="rounded=1;fillColor=#FFFFFF;strokeColor=#188038;fontSize=12;fontStyle=0;align=center;" vertex="1" parent="1">
-      <mxGeometry x="650" y="65" width="100" height="45" as="geometry"/>
+    <mxCell id="i18n-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;fontColor=#1565C0;" value="i18n (中/英)" vertex="1">
+      <mxGeometry x="780" y="58" width="165" height="34" as="geometry" />
     </mxCell>
     
-    <!-- State Management Sub-layer -->
-    <mxCell id="fe-state-layer" value="State Management: Zustand (Client) + React Query (Server) + EventBus" style="rounded=1;fillColor=#E8F5E9;strokeColor=#188038;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
-      <mxGeometry x="50" y="120" width="700" height="35" as="geometry"/>
+    <!-- ==================== 通信层 ==================== -->
+    <mxCell id="comm-arrow" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#757575;strokeWidth=2;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="500" y="100" as="sourcePoint" />
+        <mxPoint x="500" y="125" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="comm-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#757575;" value="HTTP / SSE / WebSocket" vertex="1">
+      <mxGeometry x="515" y="104" width="140" height="16" as="geometry" />
     </mxCell>
     
-    <!-- Components Sub-layer -->
-    <mxCell id="fe-components" value="Components: Chat UI │ Tool Renderer (22+ Tools) │ File Explorer │ Agent Config │ Settings" style="rounded=1;fillColor=#E8F5E9;strokeColor=#188038;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
-      <mxGeometry x="50" y="163" width="700" height="35" as="geometry"/>
+    <mxCell id="comm-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=2;arcSize=4;" value="" vertex="1">
+      <mxGeometry x="40" y="125" width="920" height="55" as="geometry" />
+    </mxCell>
+    <mxCell id="comm-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#F9A825;" value="通信层 (Communication)" vertex="1">
+      <mxGeometry x="400" y="128" width="200" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="rest-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F9A825;fontSize=12;fontColor=#F9A825;" value="REST API" vertex="1">
+      <mxGeometry x="55" y="150" width="280" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="sse-stream" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F9A825;fontSize=12;fontColor=#F9A825;fontStyle=1;" value="⇅ SSE Streaming" vertex="1">
+      <mxGeometry x="355" y="150" width="290" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="websocket" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F9A825;fontSize=12;fontColor=#F9A825;" value="WebSocket Tunnel" vertex="1">
+      <mxGeometry x="665" y="150" width="280" height="24" as="geometry" />
     </mxCell>
     
-    <!-- ===== COMMUNICATION LAYER (Yellow) ===== -->
-    <mxCell id="comm-layer" value="Communication:  REST API  │  SSE Streaming (60fps RAF)  │  WebSocket" style="rounded=1;fillColor=#FEEFC3;strokeColor=#E37400;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="30" y="220" width="740" height="40" as="geometry"/>
+    <!-- ==================== 核心服务层 ==================== -->
+    <mxCell id="core-arrow" parent="1" style="endArrow=classic;html=1;strokeColor=#757575;strokeWidth=2;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="500" y="180" as="sourcePoint" />
+        <mxPoint x="500" y="210" as="targetPoint" />
+      </mxGeometry>
     </mxCell>
     
-    <!-- ===== BACKEND LAYER (Blue) ===== -->
-    <mxCell id="backend-layer" value="Backend (Express + TypeScript)" style="rounded=1;fillColor=#C6DAFC;strokeColor=#1A73E8;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
-      <mxGeometry x="30" y="275" width="740" height="200" as="geometry"/>
+    <mxCell id="core-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=3;arcSize=3;" value="" vertex="1">
+      <mxGeometry x="40" y="210" width="920" height="410" as="geometry" />
+    </mxCell>
+    <mxCell id="core-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#1B5E20;" value="核心服务层 (Backend + AI Integration)" vertex="1">
+      <mxGeometry x="320" y="216" width="360" height="22" as="geometry" />
     </mxCell>
     
-    <!-- Routes Sub-layer -->
-    <mxCell id="be-routes" value="Routes: /agents │ /mcp │ /a2a │ /files │ /commands │ /projects │ /tasks │ /usage │ /plugins" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
-      <mxGeometry x="50" y="310" width="700" height="30" as="geometry"/>
+    <!-- 路由层 -->
+    <mxCell id="route-group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="55" y="244" width="890" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="route-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#2E7D32;" value="路由层 (API Routes)" vertex="1">
+      <mxGeometry x="65" y="247" width="130" height="14" as="geometry" />
+    </mxCell>
+    <mxCell id="route-agents" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;fontColor=#2E7D32;" value="agents" vertex="1">
+      <mxGeometry x="65" y="264" width="160" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="route-sessions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;fontColor=#2E7D32;" value="sessions" vertex="1">
+      <mxGeometry x="235" y="264" width="160" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="route-a2a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;fontColor=#2E7D32;" value="a2a" vertex="1">
+      <mxGeometry x="405" y="264" width="160" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="route-mcp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;fontColor=#2E7D32;" value="mcp" vertex="1">
+      <mxGeometry x="575" y="264" width="160" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="route-more" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;fontColor=#2E7D32;" value="tasks / files / plugins ..." vertex="1">
+      <mxGeometry x="745" y="264" width="190" height="24" as="geometry" />
     </mxCell>
     
-    <!-- Services Sub-layer Container -->
-    <mxCell id="be-services-container" value="Services" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
-      <mxGeometry x="50" y="350" width="700" height="115" as="geometry"/>
+    <!-- 服务层 -->
+    <mxCell id="svc-group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="55" y="302" width="890" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="svc-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#2E7D32;" value="服务层 (Core Services)" vertex="1">
+      <mxGeometry x="65" y="305" width="140" height="14" as="geometry" />
     </mxCell>
     
-    <!-- Services Grid - Row 1 -->
-    <mxCell id="svc-session" value="Session&#xa;Manager" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="65" y="375" width="100" height="38" as="geometry"/>
+    <!-- 状态管理 -->
+    <mxCell id="state-svc-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="65" y="322" width="210" height="42" as="geometry" />
     </mxCell>
-    <mxCell id="svc-agent" value="Agent&#xa;Storage" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="175" y="375" width="100" height="38" as="geometry"/>
+    <mxCell id="state-svc-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1B5E20;" value="📦 状态管理" vertex="1">
+      <mxGeometry x="70" y="324" width="80" height="12" as="geometry" />
     </mxCell>
-    <mxCell id="svc-project" value="Project&#xa;Metadata" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="285" y="375" width="100" height="38" as="geometry"/>
+    <mxCell id="session-mgr" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Session" vertex="1">
+      <mxGeometry x="70" y="338" width="60" height="22" as="geometry" />
     </mxCell>
-    <mxCell id="svc-askuser" value="AskUser&#xa;Question" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="395" y="375" width="100" height="38" as="geometry"/>
+    <mxCell id="agent-storage" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Agent" vertex="1">
+      <mxGeometry x="137" y="338" width="60" height="22" as="geometry" />
     </mxCell>
-    <mxCell id="svc-plugin" value="Plugin&#xa;System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="505" y="375" width="100" height="38" as="geometry"/>
-    </mxCell>
-    <mxCell id="svc-context" value="Context&#xa;Builder" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="615" y="375" width="120" height="38" as="geometry"/>
+    <mxCell id="proj-meta" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Project" vertex="1">
+      <mxGeometry x="204" y="338" width="60" height="22" as="geometry" />
     </mxCell>
     
-    <!-- Services Grid - Row 2 -->
-    <mxCell id="svc-scheduler" value="Scheduler&#xa;Service" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="65" y="420" width="100" height="38" as="geometry"/>
+    <!-- 任务执行 -->
+    <mxCell id="task-svc-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="285" y="322" width="175" height="42" as="geometry" />
     </mxCell>
-    <mxCell id="svc-task" value="Task&#xa;Executor" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="175" y="420" width="100" height="38" as="geometry"/>
+    <mxCell id="task-svc-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1B5E20;" value="⚡ 任务执行" vertex="1">
+      <mxGeometry x="290" y="324" width="80" height="12" as="geometry" />
     </mxCell>
-    <mxCell id="svc-a2a" value="A2A&#xa;Services" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="285" y="420" width="100" height="38" as="geometry"/>
+    <mxCell id="scheduler" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Scheduler" vertex="1">
+      <mxGeometry x="290" y="338" width="75" height="22" as="geometry" />
     </mxCell>
-    <mxCell id="svc-slack" value="Slack&#xa;Integration" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="395" y="420" width="100" height="38" as="geometry"/>
-    </mxCell>
-    <mxCell id="svc-tunnel" value="Tunnel&#xa;Service" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="505" y="420" width="100" height="38" as="geometry"/>
-    </mxCell>
-    <mxCell id="svc-metrics" value="Metrics &amp;&#xa;Usage" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="615" y="420" width="120" height="38" as="geometry"/>
+    <mxCell id="executor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Executor" vertex="1">
+      <mxGeometry x="372" y="338" width="75" height="22" as="geometry" />
     </mxCell>
     
-    <!-- ===== AI INTEGRATION LAYER (Blue) ===== -->
-    <mxCell id="ai-layer" value="AI Integration" style="rounded=1;fillColor=#C6DAFC;strokeColor=#1A73E8;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
-      <mxGeometry x="30" y="490" width="740" height="85" as="geometry"/>
+    <!-- 扩展能力 -->
+    <mxCell id="ext-svc-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="470" y="322" width="270" height="42" as="geometry" />
+    </mxCell>
+    <mxCell id="ext-svc-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1B5E20;" value="🔌 扩展能力" vertex="1">
+      <mxGeometry x="475" y="324" width="80" height="12" as="geometry" />
+    </mxCell>
+    <mxCell id="a2a-svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="A2A" vertex="1">
+      <mxGeometry x="475" y="338" width="75" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="plugin-svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Plugin" vertex="1">
+      <mxGeometry x="557" y="338" width="75" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="mcp-svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="MCP" vertex="1">
+      <mxGeometry x="639" y="338" width="75" height="22" as="geometry" />
     </mxCell>
     
-    <!-- CodeBuddy Agent SDK Container -->
-    <mxCell id="ai-sdk-container" value="CodeBuddy Agent SDK" style="rounded=1;fillColor=#E3F2FD;strokeColor=#1A73E8;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
-      <mxGeometry x="50" y="520" width="700" height="48" as="geometry"/>
+    <!-- 外部通信 -->
+    <mxCell id="comm-svc-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="750" y="322" width="185" height="42" as="geometry" />
+    </mxCell>
+    <mxCell id="comm-svc-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1B5E20;" value="📡 外部通信" vertex="1">
+      <mxGeometry x="755" y="324" width="80" height="12" as="geometry" />
+    </mxCell>
+    <mxCell id="wechat-svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="企微" vertex="1">
+      <mxGeometry x="755" y="338" width="80" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="tunnel-svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=9;fontColor=#2E7D32;" value="Tunnel" vertex="1">
+      <mxGeometry x="842" y="338" width="80" height="22" as="geometry" />
     </mxCell>
     
-    <!-- SDK Components -->
-    <mxCell id="sdk-session" value="Session API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="65" y="538" width="140" height="24" as="geometry"/>
+    <!-- ==================== 智能动态规划 ==================== -->
+    <mxCell id="ai-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#1B5E20;strokeWidth=2;" value="" vertex="1">
+      <mxGeometry x="55" y="382" width="890" height="228" as="geometry" />
     </mxCell>
-    <mxCell id="sdk-tool" value="Tool System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="215" y="538" width="140" height="24" as="geometry"/>
+    <mxCell id="ai-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#1B5E20;" value="🧠 智能动态规划 (Agent SDK - CodeBuddy/OpenCode)" vertex="1"><mxGeometry x="290" y="387" width="420" height="18" as="geometry" /></mxCell>
+    
+    <!-- Agent Loop -->
+    <mxCell id="loop-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#1B5E20;strokeWidth=1;" value="" vertex="1">
+      <mxGeometry x="70" y="410" width="860" height="110" as="geometry" />
     </mxCell>
-    <mxCell id="sdk-mcp" value="MCP Protocol" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="365" y="538" width="140" height="24" as="geometry"/>
-    </mxCell>
-    <mxCell id="sdk-streaming" value="Streaming Handler" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="515" y="538" width="140" height="24" as="geometry"/>
-    </mxCell>
-    <mxCell id="sdk-subagent" value="Subagents" style="rounded=1;fillColor=#FFFFFF;strokeColor=#1A73E8;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="665" y="538" width="70" height="24" as="geometry"/>
+    <mxCell id="loop-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#1B5E20;" value="🔄 Agent Loop" vertex="1">
+      <mxGeometry x="80" y="413" width="100" height="14" as="geometry" />
     </mxCell>
     
-    <!-- ===== EXTERNAL SERVICES LAYER (Purple) ===== -->
-    <mxCell id="ext-layer" value="External Services" style="rounded=1;fillColor=#E8D5E8;strokeColor=#7B1FA2;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;align=left;spacingLeft=15;spacingTop=8;" vertex="1" parent="1">
-      <mxGeometry x="30" y="590" width="740" height="75" as="geometry"/>
+    <!-- Step 1 -->
+    <mxCell id="step1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=12;fontColor=#1B5E20;fontStyle=1;" value="① Gather Context
+(收集上下文)" vertex="1">
+      <mxGeometry x="95" y="432" width="200" height="45" as="geometry" />
     </mxCell>
     
-    <!-- External Service Boxes -->
-    <mxCell id="ext-anthropic" value="Anthropic&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="50" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-openai" value="OpenAI&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="160" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-a2a" value="A2A&#xa;Agents" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="270" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-slack" value="Slack&#xa;API" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="380" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-posthog" value="PostHog&#xa;Analytics" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="490" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-mcp" value="MCP&#xa;Servers" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="600" y="622" width="100" height="36" as="geometry"/>
-    </mxCell>
-    <mxCell id="ext-fs" value="File&#xa;System" style="rounded=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;fontSize=11;align=center;" vertex="1" parent="1">
-      <mxGeometry x="710" y="622" width="50" height="36" as="geometry"/>
+    <!-- Arrow 1→2 -->
+    <mxCell id="arrow12" parent="1" style="endArrow=classic;html=1;strokeColor=#1B5E20;strokeWidth=2;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="300" y="454" as="sourcePoint" />
+        <mxPoint x="360" y="454" as="targetPoint" />
+      </mxGeometry>
     </mxCell>
     
-    <!-- ===== CONNECTION ARROWS ===== -->
-    <!-- Frontend to Communication -->
-    <mxCell id="arrow-fe-comm" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="frontend-layer" target="comm-layer">
-      <mxGeometry relative="1" as="geometry"/>
+    <!-- Step 2 -->
+    <mxCell id="step2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=12;fontColor=#1B5E20;fontStyle=1;" value="② Take Action
+(执行动作)" vertex="1">
+      <mxGeometry x="365" y="432" width="200" height="45" as="geometry" />
     </mxCell>
     
-    <!-- Communication to Backend -->
-    <mxCell id="arrow-comm-be" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="comm-layer" target="backend-layer">
-      <mxGeometry relative="1" as="geometry"/>
+    <!-- Arrow 2→3 -->
+    <mxCell id="arrow23" parent="1" style="endArrow=classic;html=1;strokeColor=#1B5E20;strokeWidth=2;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="570" y="454" as="sourcePoint" />
+        <mxPoint x="630" y="454" as="targetPoint" />
+      </mxGeometry>
     </mxCell>
     
-    <!-- Backend to AI Integration -->
-    <mxCell id="arrow-be-ai" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="backend-layer" target="ai-layer">
-      <mxGeometry relative="1" as="geometry"/>
+    <!-- Step 3 -->
+    <mxCell id="step3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=12;fontColor=#1B5E20;fontStyle=1;" value="③ Verify Work
+(验证工作)" vertex="1">
+      <mxGeometry x="635" y="432" width="200" height="45" as="geometry" />
     </mxCell>
     
-    <!-- AI Integration to External Services -->
-    <mxCell id="arrow-ai-ext" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ai-layer" target="ext-layer">
-      <mxGeometry relative="1" as="geometry"/>
+    <!-- Arrow 3→Repeat -->
+    <mxCell id="arrow3-repeat" parent="1" style="endArrow=classic;html=1;strokeColor=#E65100;strokeWidth=2;dashed=1;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="735" y="477" as="sourcePoint" />
+        <mxPoint x="565" y="500" as="targetPoint" />
+        <Array as="points">
+          <mxPoint x="735" y="500" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- Repeat - 增大与上层间距 -->
+    <mxCell id="repeat-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=12;fontColor=#E65100;fontStyle=1;strokeWidth=2;" value="④ Repeat (循环迭代)" vertex="1">
+      <mxGeometry x="365" y="495" width="200" height="20" as="geometry" />
+    </mxCell>
+    
+    <!-- Arrow Repeat→Step1 -->
+    <mxCell id="repeat-arrow-left" parent="1" style="endArrow=classic;html=1;strokeColor=#E65100;strokeWidth=2;dashed=1;curved=1;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="365" y="500" as="sourcePoint" />
+        <mxPoint x="195" y="477" as="targetPoint" />
+        <Array as="points">
+          <mxPoint x="280" y="500" />
+          <mxPoint x="195" y="500" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- SDK 子组件 -->
+    <mxCell id="session-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=11;fontColor=#1B5E20;" value="📋 Session API" vertex="1">
+      <mxGeometry x="70" y="530" width="165" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="tool-system" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=11;fontColor=#1B5E20;" value="🔧 Tool System" vertex="1">
+      <mxGeometry x="245" y="530" width="165" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="skills" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=11;fontColor=#1B5E20;" value="✨ Skills" vertex="1">
+      <mxGeometry x="420" y="530" width="165" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="mcp-protocol" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=11;fontColor=#1B5E20;" value="🔗 MCP Protocol" vertex="1">
+      <mxGeometry x="595" y="530" width="165" height="35" as="geometry" />
+    </mxCell>
+    <mxCell id="subagents" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1B5E20;fontSize=11;fontColor=#1B5E20;" value="🤖 Subagents" vertex="1">
+      <mxGeometry x="770" y="530" width="165" height="35" as="geometry" />
+    </mxCell>
+    
+    <!-- 能力标签 -->
+    <mxCell id="cap-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#1B5E20;fontStyle=2;" value="核心能力：" vertex="1">
+      <mxGeometry x="70" y="572" width="60" height="14" as="geometry" />
+    </mxCell>
+    <mxCell id="cap1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="代码生成" vertex="1">
+      <mxGeometry x="135" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="文件操作" vertex="1">
+      <mxGeometry x="235" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="命令执行" vertex="1">
+      <mxGeometry x="335" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="网络搜索" vertex="1">
+      <mxGeometry x="435" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="多模态理解" vertex="1">
+      <mxGeometry x="535" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="A2A 协作" vertex="1">
+      <mxGeometry x="635" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="自主决策" vertex="1">
+      <mxGeometry x="735" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="cap8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;fontSize=10;fontColor=#2E7D32;" value="..." vertex="1">
+      <mxGeometry x="835" y="570" width="90" height="24" as="geometry" />
+    </mxCell>
+    
+    <!-- ==================== 外部服务层 ==================== -->
+    <mxCell id="ext-arrow" parent="1" style="endArrow=classic;html=1;strokeColor=#757575;strokeWidth=2;" value="" edge="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="500" y="620" as="sourcePoint" />
+        <mxPoint x="500" y="670" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="ext-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;arcSize=4;" value="" vertex="1">
+      <mxGeometry x="40" y="670" width="920" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="ext-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#C62828;" value="外部服务层 (External Services)" vertex="1">
+      <mxGeometry x="370" y="674" width="260" height="20" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="anthropic-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="Anthropic API" vertex="1">
+      <mxGeometry x="55" y="698" width="140" height="34" as="geometry" />
+    </mxCell>
+    <mxCell id="openai-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="OpenAI API" vertex="1">
+      <mxGeometry x="205" y="698" width="140" height="34" as="geometry" />
+    </mxCell>
+    <mxCell id="a2a-agents" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="A2A Agents" vertex="1">
+      <mxGeometry x="355" y="698" width="140" height="34" as="geometry" />
+    </mxCell>
+    <mxCell id="wechat-api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="企业微信 API" vertex="1">
+      <mxGeometry x="505" y="698" width="140" height="34" as="geometry" />
+    </mxCell>
+    <mxCell id="posthog" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="PostHog" vertex="1">
+      <mxGeometry x="655" y="698" width="140" height="34" as="geometry" />
+    </mxCell>
+    <mxCell id="mcp-servers" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;fontColor=#C62828;" value="MCP Servers" vertex="1">
+      <mxGeometry x="805" y="698" width="140" height="34" as="geometry" />
     </mxCell>
     
   </root>
