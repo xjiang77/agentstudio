@@ -1,0 +1,64 @@
+{
+  "flags": {
+    "use_codebuddy_adapter": {
+      "name": "use_codebuddy_adapter",
+      "description": "Enable CodeBuddy adapter instead of Claude Code adapter",
+      "default": false,
+      "enabled": true,
+      "rollout": [
+        {
+          "name": "development",
+          "percentage": 100,
+          "environment": "development"
+        },
+        {
+          "name": "beta_users",
+          "percentage": 0,
+          "users": ["kevinxjiang"],
+          "environment": "production"
+        },
+        {
+          "name": "canary",
+          "percentage": 5,
+          "environment": "production"
+        }
+      ]
+    },
+    "enable_jsonl_pagination": {
+      "name": "enable_jsonl_pagination",
+      "description": "Enable pagination for JSONL session history to improve performance with large session files",
+      "default": true,
+      "enabled": true,
+      "rollout": [
+        {
+          "name": "production",
+          "percentage": 100
+        }
+      ]
+    },
+    "enable_circuit_breaker": {
+      "name": "enable_circuit_breaker",
+      "description": "Enable circuit breaker pattern for adapter operations to prevent cascading failures",
+      "default": true,
+      "enabled": true,
+      "rollout": [
+        {
+          "name": "production",
+          "percentage": 100
+        }
+      ]
+    },
+    "enable_observable_adapter": {
+      "name": "enable_observable_adapter",
+      "description": "Enable comprehensive metrics and logging for adapter operations",
+      "default": true,
+      "enabled": true,
+      "rollout": [
+        {
+          "name": "production",
+          "percentage": 100
+        }
+      ]
+    }
+  }
+}

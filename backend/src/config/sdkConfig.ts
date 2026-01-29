@@ -21,8 +21,8 @@ export const SDK_ENGINE = process.env.AGENT_SDK || 'claude-code';
 // Valid SDK engine types
 export type SdkEngine = 'claude-code' | 'claude-internal' | 'code-buddy';
 
-// Validate SDK engine (currently only claude-code and claude-internal are supported)
-const VALID_ENGINES: SdkEngine[] = ['claude-code', 'claude-internal'];
+// Validate SDK engine (claude-code, claude-internal, and code-buddy are supported)
+const VALID_ENGINES: SdkEngine[] = ['claude-code', 'claude-internal', 'code-buddy'];
 if (!VALID_ENGINES.includes(SDK_ENGINE as SdkEngine)) {
   console.warn(`⚠️  Invalid AGENT_SDK="${SDK_ENGINE}", falling back to "claude-code"`);
   console.warn(`⚠️  Supported engines: ${VALID_ENGINES.join(', ')}`);
@@ -33,7 +33,7 @@ if (!VALID_ENGINES.includes(SDK_ENGINE as SdkEngine)) {
 const SDK_DIR_MAP: Record<SdkEngine, string> = {
   'claude-code': '.claude',
   'claude-internal': '.claude-internal',
-  'code-buddy': '.codebuddy' // Not yet supported
+  'code-buddy': '.codebuddy'
 };
 
 /**
@@ -61,11 +61,15 @@ export function getProjectsDir(): string {
  * Get the SDK config file path
  * - claude-code: ~/.claude.json (in home directory)
  * - claude-internal: ~/.claude-internal/.claude.json (inside SDK directory)
+ * - code-buddy: ~/.codebuddy/settings.json (inside SDK directory)
  */
 export function getSdkConfigPath(): string {
   if (SDK_ENGINE === 'claude-code') {
     // Claude Code stores config at ~/.claude.json
     return path.join(os.homedir(), '.claude.json');
+  } else if (SDK_ENGINE === 'code-buddy') {
+    // Code Buddy stores config at ~/.codebuddy/settings.json
+    return path.join(getSdkDir(), 'settings.json');
   } else {
     // Claude Internal stores config inside its directory: ~/.claude-internal/.claude.json
     return path.join(getSdkDir(), '.claude.json');
